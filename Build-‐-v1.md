@@ -1,6 +1,3 @@
-# ProxiTalk v1.0 - Build Log (Items)
-While I put the final touches on the build log itself I realized some of yall may want to start ordering / sourcing parts so they can ship why you wait till this weekend. Below should be all the parts I bought for the project excluding the tools / random bits of wire I used and the 3D printed case.
-
 # Shopping List
 These are the components required to make this build. All links are where I personally obtained them, but I have no affiliation with any of these sites. If you find the parts somewhere else, you can use them. However, please keep in mind that I cannot promise the setup/build instructions will remain exactly the same. If you have any questions about case mods or other modifications to the build, please don't hesitate to ask.
 
