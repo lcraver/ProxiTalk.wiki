@@ -64,6 +64,6 @@ https://www.amazon.com/dp/B096M2HQLK
 - Wire Cutters
 - Needle Nose Pliers
 
-# Full Costs
+## Full Costs
 Everything from the places I bought them: **$127.56** 
 Unfortunately, this cost ended up being a bit higher than expected. A future version made with a custom board would likely reduce the price significantly at scale. However, given that we have to buy so many discrete components, I couldn't see it getting much lower overall with this setup. If money is tight, consider cutting out the onboard audio and other optional features, and you can get it to be just under $100.
