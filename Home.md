@@ -7,10 +7,9 @@ A ProxiTalk is any device running the ProxiTalk OS, which is designed to create 
 Please refer to the guides in the sidebar of the wiki!
 
 ## Build Guides
-- [Build - 1. Shopping List](Build%20-%201.%20Shopping%20List.md) - Everything you need to purchase to build your ProxiTalk
-- [Build - 2. Guide](Build%20-%202.%20Guide.md) - Step-by-step assembly instructions
-- [Build - 3. Software Install](Build%20-%203.%20Software%20Install.md) - Setting up the software on your device
+- [Build - 1. Shopping List](/Build---1.-Shopping-List) - Everything you need to purchase to build your ProxiTalk
+- [Build - 2. Guide](/Build---2.-Guide) - Step-by-step assembly instructions
+- [Build - 3. Software Install](/Build---3.-Software-Install) - Setting up the software on your device
 
 ## Development
-- [Development - Apps](Development%20-%20Apps.md) - Guide for developing applications for ProxiTalk
-
+- [Development - Apps](/Development---Apps) - Guide for developing applications for ProxiTalk
