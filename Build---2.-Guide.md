@@ -43,7 +43,7 @@ The ProxiTalk case is designed to be 3D printed using PLA filament. The [case fi
 
 If you have your own 3D printer, that's lovely! If not, you might need to find someone with a 3D printer or a makerspace where you can use one. There are also services that will print your files and ship them to you, but I've never used one and can't say whether they work well or not. You could also improvise or design a case from your own materials if you wanted! This guide is working under the assumption that you're printing this case though which does affect the order parts are assembled in.
 
-![proxi-case](wiki/imgs/build/case-parts.jpg)
+![proxi-case](/wiki/imgs/build/case-parts.jpg)
 
 > [!IMPORTANT] 
 > At this point, you should have 4 distinct pieces: The bottom plate, a middle plate, a face plate, and a cap for the power switch. Check to make sure that they all fit together.
