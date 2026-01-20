@@ -84,7 +84,7 @@ You'll need to be able to log in on the Raspberry Pi to set up the ProxiTalk sof
 -   When prompted for a password, use `dietpi`
 -   DietPi may prompt you through some first-time-setup steps like updating the root and user passwords. Work through those and close out of any TUI (Text UI) you land in. You should be able to reach a shell prompt:
 
-![shell-prompt](../wiki/imgs/build/diet-pi-prompt.png)
+![shell-prompt](imgs/build/diet-pi-prompt.png)
 
 -   While you're here, go ahead and enable **I2C** (it's just a protocol the Pi will use to communicate with some of the peripherals you connect):
     -   Run `sudo dietpi-config`
@@ -107,7 +107,7 @@ You will be using the Rasberry Pi GPIO (general purpose input/output) pins to po
 > [!TIP] 
 > It's okay if the first soldering job of your life isn't perfect! Remember that you can always de-solder something if you make a mistake. In my experience it's pretty hard to permanently damage the PCB itself. Just make sure that all your pins have a reliable contact to the PCB and that there aren't any shorts.
 
-![Raspberry Pi Zero pin diagram](../wiki/imgs/build/raspberry-pi-zero-pins.jpg)
+![Raspberry Pi Zero pin diagram](imgs/build/raspberry-pi-zero-pins.jpg)
 *This is the pinout diagram for your Raspberry Pi Zero. You'll reference it often!*
 
 > [!TIP]
@@ -125,7 +125,7 @@ You will be using the Rasberry Pi GPIO (general purpose input/output) pins to po
 
 In this section, you will connect the battery and use it to power the Raspberry Pi.
 
-![ProxiTalk power system](../wiki/imgs/build/power-system.jpg)
+![ProxiTalk power system](imgs/build/power-system.jpg)
 
 > [!WARNING] 
 > Lithium-ion batteries can catch fire or have other violent chemical reactions if damaged. The one from the shopping list is pretty sturdy, but do not fold, crack, or puncture it.
@@ -140,7 +140,7 @@ To connect the battery, you'll make the following connections:
 
 -   **USB-C Breakout Board** `GND` -> *both* **PowerBoost 1000C** `G` *and* **Raspberry Pi** `Ground` (there's several options, the picture uses `Pin 25`). I soldered a T-junction but do whatever works best for you!
     
-   ![t-splice](../wiki/imgs/build/gnd-splice.jpg)
+   ![t-splice](imgs/build/gnd-splice.jpg)
    
 -   **USB-C Breakout Board** `VBUS` -> **PowerBoost 1000C** `5Vo`. This supplies 5V from the USB-C port which is used to charge the battery.
 -   **PowerBoost 1000C** `5V` -> **Raspberry Pi** `5v` (there's several options, the picture uses `Pin 4`). The **PowerBoost 1000C** board is specifically designed to supply a steady 5.2V from this pin off the battery in a way that is useful for powering 5V boards like the Raspberry Pi!
@@ -161,11 +161,11 @@ In this section, you'll connect the speaker and use it to play sounds from the R
 
 ### Hardware
 
-![Audio System](../wiki/imgs/build/audio-system.jpg)
+![Audio System](imgs/build/audio-system.jpg)
 
 You'll connect the speaker to the Raspberry Pi through the **Adafruit Speaker Bonnet**. The speaker bonnet PCB has a grid of connectors that corresponds directly to the GPIO pins on the Raspberry Pi, if you can imagine it sitting directly on top of the Rasbperry Pi (like a bonnet)! The ProxiTalk case installs the bonnet next to rather than on top of the Raspberry Pi, so you'll make the connections you need piecemeal rather than soldering the whole grid at once.
 
-![Bonnet Example](../wiki/imgs/build/pi-zero-bonnet-example.jpg)
+![Bonnet Example](imgs/build/pi-zero-bonnet-example.jpg)
 *This is an example of a similar "bonnet" PCB attached to a Raspberry Pi Zero. Note how each pin on the bonnet corresponds directly to a pin on the Raspberry Pi.*
 
 To get your bearings, locate the pin on the **Adafruit Speaker Bonnet**'s GPIO connectors that corresponds to the Raspberry Pi's `Pin 2` (if the pi were wearing the bonnet as a hat!) and notice how you can trace an impression in the PCB from it to 3 connectors labeled `5V`. On the Raspberry Pi, `Pin 2` connects directly to the Pi's 5V circuit. Hence if you connect the Raspberry Pi's `Pin 2` to the corresponding pin on the speaker bonnet, you'll be supplying the bonnet with 5V power as it expects.
@@ -223,7 +223,7 @@ Solder the following connections:
 
 Next, you'll seat all the components in the ProxiTalk case bottom:
 
-![Bottom Assembly](../wiki/imgs/bottom-assembly.jpg)
+![Bottom Assembly](imgs/bottom-assembly.jpg)
 
 Once you have the middle plate on and the screen and keyboard connected, it will be very cumbersome to work on anything in the bottom of the case, so take your time to get things how you like them. Once you're feeling good about your work, you can secure any particularly loose bits with hot glue. **DO NOT** glue the battery down. It should fit very snug in the case without glue.
 
@@ -232,11 +232,11 @@ Once you have the middle plate on and the screen and keyboard connected, it will
 
 Next, you'll enclose the bottom with the ProxiTalk's middle plate. Route your loose wires through the holes for the screen and the keyboard. The screen needs a `GND`, a `3V`, and the `SDA` and `SCL` connections. The keyboard needs a `GND` and a `3V`.
 
-![Middle Plate Wires](../wiki/imgs/build/middle-plate-application.jpg)
+![Middle Plate Wires](imgs/build/middle-plate-application.jpg)
 
 ### Wiring the screen
 
-![Screen Attachment](../wiki/imgs/build/screen-attachment.jpg)
+![Screen Attachment](imgs/build/screen-attachment.jpg)
 
 To connect the screen, tim the wires to length so you don't have too much slack and then solder the following connections::
 
@@ -247,18 +247,18 @@ To connect the screen, tim the wires to length so you don't have too much slack 
     
     Make sure your wire routing allows you to seat the screen in the middle plate properly. Crossed or bunched wires can stack on the Raspberry Pi. The screen will stand off from the plate a little bit because of the pins that secure the screen itself to the PCB, but it shouldn't have any single high point that causes it to see-saw.
     
-![Screen Situated](../wiki/imgs/build/screen-situated.jpg)
+![Screen Situated](imgs/build/screen-situated.jpg)
 
 ### Wiring the keyboard
 
 To wire the keyboard, you'll first need to get it out of that bulky case!
 
-![Keyboard Disassembly](../wiki/imgs/build/keyboard-disassembly.jpg)
+![Keyboard Disassembly](imgs/build/keyboard-disassembly.jpg)
 *Break it so you can make something better!*
 
 -   Use something flat that is easy to control with good leverage to pry apart the case. Wedge your tool into the seam on the side and pry - it should pop open pretty easily. Just don't gouge yourself by mistake!
 
-![Keyboard Components](../wiki/imgs/build/keyboard-components.jpg)
+![Keyboard Components](imgs/build/keyboard-components.jpg)
 *You need the keyboard PCB and membrane keys.*
 
 -   On the keyboard PCB mark which terminal has the red wire (this is the 3V supply from the battery) and which has the black wire (this is the ground).
@@ -274,7 +274,7 @@ To wire the keyboard, you'll first need to get it out of that bulky case!
 
 These two connections only supply power to the PCB. Data will be connected over Bluetooth.
 
-![Keyboard PCB situated](../wiki/imgs/build/keyboard-pcb-situated.jpg)
+![Keyboard PCB situated](imgs/build/keyboard-pcb-situated.jpg)
 
 > [!IMPORTANT] 
 > As with the screen, make sure that the PCB lies as flat as you can get it in the case. The middle plate is very thin and piled on a bunch of unruly wires so it's hard to completely eliminate bulging, but see what you can do to manage the worst of it. Verify that the top cover of the case fits over everything with the keyboard membrane in place.
@@ -442,7 +442,7 @@ Now when you turn off and turn on the ProxiTalk, DietPi should automatically log
 
 In this section, you'll close up the finished ProxiTalk!
 
-![Finished Assembly](../wiki/imgs/build/final-assembly.jpg)
+![Finished Assembly](imgs/build/final-assembly.jpg)
 
 -   Using as little hot glue as you can, affix the screen and keyboard in the case
 -   Using as little hot glue as you can, close up the case!
